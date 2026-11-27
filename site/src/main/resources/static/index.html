@@ -1,12 +1,103 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Portifólio de Programação - Maria Julia  de Oliveira</title>
-    <link rel ="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Maria — código limpo e produtos reais.">
+  <title>Portifólio | Maria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Bem-Vindo ao meu Portifólio</h1>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Ir para o início">&lt;/&gt; PortifJu</a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#linguagens">Linguagens</a>
+      <a href="#tecnologias">Tecnologias</a>
+      <a href="#ferramentas">Ferramentas</a>
+    </nav>
+    <button class="menu-button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <p class="terminal-line">$ olá, eu sou a Maria e esse é meu portifólio</p>
+      <div class="hero-copy">
+        <h1><span>Código limpo.</span><br>Produtos reais.</h1>
+        <p>Desenvolvedor focado em transformar ideias em aplicações<br class="desktop-only"> rápidas, acessíveis e bem estruturadas. Esta é a minha stack.</p>
+      </div>
+
+      <div class="summary-grid" aria-label="Resumo das habilidades">
+        <article class="summary-card">
+          <h2>Linguagens</h2>
+          <div class="tags">
+            <span>HTML</span><span>Python</span><span>JavaScript</span><span>Java</span><span>C</span><span>SQL</span><span>PHP</span><span>CSS</span>
+          </div>
+        </article>
+        <article class="summary-card">
+          <h2>Tecnologias</h2>
+          <div class="tags">
+            <span>MongoDB</span><span>MariaDB</span><span>Beekeeper</span><span>NetBeans</span><span>GitHub</span><span>Replit</span><span>VSCode</span><span>Vercel</span><span>Figma</span>
+          </div>
+        </article>
+        <article class="summary-card">
+          <h2>Ferramentas</h2>
+          <div class="tags">
+            <span>Framework</span><span>Scikit-learn</span><span>Matplot</span><span>Pandas</span><span>Json</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="knowledge-section" id="linguagens">
+      <div class="section-heading">
+        <p class="eyebrow">01 / fundamentos</p>
+        <h2>Linguagens</h2>
+        <p>As linguagens que uso para estruturar interfaces, criar regras de negócio, trabalhar com dados e construir soluções completas.</p>
+      </div>
+      <div class="explanation-grid">
+        <article class="explanation-card"><span class="number">01</span><h3>HTML</h3><p>Linguagem de marcação usada para estruturar o conteúdo das páginas, como títulos, textos, imagens, links e formulários.</p></article>
+        <article class="explanation-card"><span class="number">02</span><h3>Python</h3><p>Linguagem versátil e legível, muito usada em automação, análise de dados, inteligência artificial e desenvolvimento web.</p></article>
+        <article class="explanation-card"><span class="number">03</span><h3>JavaScript</h3><p>Adiciona comportamento e interatividade às páginas e também permite criar aplicações no servidor com diferentes ambientes.</p></article>
+        <article class="explanation-card"><span class="number">04</span><h3>Java</h3><p>Linguagem orientada a objetos, conhecida pela portabilidade e utilizada em sistemas corporativos, web e aplicativos.</p></article>
+        <article class="explanation-card"><span class="number">05</span><h3>C</h3><p>Linguagem de alto desempenho que oferece controle próximo ao hardware e é comum em sistemas, embarcados e aplicações robustas.</p></article>
+        <article class="explanation-card"><span class="number">06</span><h3>SQL</h3><p>Linguagem usada para consultar, inserir, atualizar e organizar informações armazenadas em bancos de dados relacionais.</p></article>
+        <article class="explanation-card"><span class="number">07</span><h3>PHP</h3><p>Linguagem executada no servidor, muito utilizada para criar páginas dinâmicas, APIs e aplicações conectadas a bancos de dados.</p></article>
+        <article class="explanation-card"><span class="number">08</span><h3>CSS</h3><p>Define a aparência da interface: cores, espaçamentos, tipografia, responsividade, animações e organização visual.</p></article>
+      </div>
+    </section>
+
+    <section class="knowledge-section alternate" id="tecnologias">
+      <div class="section-heading"><p class="eyebrow">02 / ecossistema</p><h2>Tecnologias</h2><p>Plataformas e sistemas que apoiam o desenvolvimento, o armazenamento de dados, a colaboração e a publicação dos projetos.</p></div>
+      <div class="explanation-grid">
+        <article class="explanation-card"><h3>MongoDB</h3><p>Banco de dados NoSQL que armazena informações em documentos flexíveis no formato BSON, facilitando projetos com dados variados.</p></article>
+        <article class="explanation-card"><h3>MariaDB</h3><p>Sistema de gerenciamento de banco de dados relacional, compatível com SQL e adequado para aplicações estruturadas.</p></article>
+        <article class="explanation-card"><h3>Beekeeper</h3><p>Aplicativo visual para acessar, consultar e administrar bancos de dados de maneira mais prática.</p></article>
+        <article class="explanation-card"><h3>NetBeans</h3><p>IDE que reúne editor, depurador e ferramentas de projeto, com suporte especialmente forte para desenvolvimento em Java.</p></article>
+        <article class="explanation-card"><h3>GitHub</h3><p>Plataforma para hospedar repositórios Git, acompanhar versões, colaborar em equipe e apresentar projetos.</p></article>
+        <article class="explanation-card"><h3>Replit</h3><p>Ambiente de programação online que permite escrever, executar e compartilhar projetos diretamente no navegador.</p></article>
+        <article class="explanation-card"><h3>VS Code</h3><p>Editor de código extensível com recursos como terminal integrado, depuração, extensões e controle de versões.</p></article>
+        <article class="explanation-card"><h3>Vercel</h3><p>Plataforma de hospedagem e deploy que publica aplicações web rapidamente, com integração a repositórios.</p></article>
+        <article class="explanation-card"><h3>Figma</h3><p>Ferramenta colaborativa de design para criar wireframes, protótipos, interfaces e sistemas visuais.</p></article>
+      </div>
+    </section>
+
+    <section class="knowledge-section" id="ferramentas">
+      <div class="section-heading"><p class="eyebrow">03 / produtividade</p><h2>Ferramentas</h2><p>Recursos e bibliotecas que tornam o trabalho mais organizado, produtivo e preparado para resolver problemas reais.</p></div>
+      <div class="explanation-grid tools-grid">
+        <article class="explanation-card"><h3>Framework</h3><p>Conjunto de estruturas e boas práticas que acelera o desenvolvimento e ajuda a manter o código organizado.</p></article>
+        <article class="explanation-card"><h3>Scikit-learn</h3><p>Biblioteca Python com algoritmos para aprendizado de máquina, classificação, regressão, agrupamento e avaliação.</p></article>
+        <article class="explanation-card"><h3>Matplot</h3><p>Referência ao Matplotlib, biblioteca Python para criar gráficos e visualizar dados de forma clara.</p></article>
+        <article class="explanation-card"><h3>Pandas</h3><p>Biblioteca Python usada para manipular, limpar, analisar e organizar dados em tabelas e séries.</p></article>
+        <article class="explanation-card"><h3>JSON</h3><p>Formato leve e popular para representar e trocar dados entre aplicações, APIs e serviços.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>&lt;/&gt; PortifJu</p><p>Feito com código limpo e produtos reais.</p></footer>
+  <script src="script.js"></script>
 </body>
 </html>
